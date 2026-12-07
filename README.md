@@ -151,6 +151,7 @@ The critical bridge between marketing awareness and revenue generation. This sta
 - [Instantly.ai](https://instantly.ai/) - Cold email at scale with unlimited inboxes and AI management
 - [Lavender](https://www.lavender.ai/) - AI email assistant for writing and optimizing cold emails
 - [lemlist](https://www.lemlist.com/) - Hyper-personalized outreach with dynamic images/videos
+- [LinkedCamp](https://www.linkedcamp.com/) - LinkedIn and email outreach with a hosted MCP server for AI assistants
 - [Mailshake](https://mailshake.com/) - All-in-one outreach with SHAKEspeare AI writer
 - [Outreach.ai](https://www.outreach.ai/) - Agentic AI revenue platform with Omni agent and Agent Studio
 - [Regie.ai](https://www.regie.ai/) - AI sales engagement with Auto-Pilot agents for email, phone, and LinkedIn
