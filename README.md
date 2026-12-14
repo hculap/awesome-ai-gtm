@@ -158,6 +158,7 @@ The critical bridge between marketing awareness and revenue generation. This sta
 - [Salesforge](https://www.salesforge.ai/) - Cold email and LinkedIn outreach via Agent Frank, an autonomous AI SDR
 - [Saleshandy](https://www.saleshandy.com/) - All-in-one AI outbound with lead finder, unlimited inboxes, copilot
 - [Salesloft Rhythm](https://salesloft.com/) - AI sales engagement engine, now part of combined Clari + Salesloft
+- [SeedTopic](https://seedtopic.com/en/home) - Self-serve Reddit GTM platform & REST API with free brand diagnosis, subreddit rule pre-checks, scheduled posting, logged-out verification, and 48h–30d retention refunds
 - [Smartlead](https://www.smartlead.ai/) - Cold email at scale with unlimited mailboxes, AI warmup, research agents
 - [Unify](https://www.unifygtm.com/) - AI-native warm outbound turning buying signals into email, phone, social
 
