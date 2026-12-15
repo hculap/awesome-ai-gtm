@@ -69,6 +69,7 @@ The foundational stage where entrepreneurial vision meets market reality. This c
 - [Sembly AI (Semblian)](https://www.sembly.ai/) - AI-driven market research and competitive intelligence
 - [SparkToro](https://sparktoro.com/) - Audience research tool with AI-powered insights and recommendations
 - [Statista](https://www.statista.com/) - AI Copilot for market data and statistical insights
+- [tkmetrics](https://tkmetrics.com/) - TikTok creator research that ranks influencers by median views per post and recent engagement, plus trend tracking
 
 ### Business & Brand Identity
 
