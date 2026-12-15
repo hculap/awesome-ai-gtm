@@ -93,8 +93,10 @@ The engine of organic growth and brand authority establishment. This stage repre
 - [Frase.io](https://frase.io/) - AI-powered content workstation with SERP analysis and optimization
 - [Notion AI](https://www.notion.so/product/ai) - AI-powered workspace with content generation and organization
 - [Perplexity Pages](https://www.perplexity.ai/pages) - AI-powered content creation and publishing platform
+- [Publishr](https://github.com/CancelYourSaas/publishr-mcp) - MCP server that writes, scores and publishes SEO articles
 - [Search Atlas (OTTO SEO)](https://searchatlas.com/) - AI SEO automation platform with automated fixes
 - [Semrush](https://www.semrush.com/) - Comprehensive digital marketing platform with ContentShake AI
+- [SEO MCP](https://github.com/CancelYourSaas/seo-mcp) - MCP server for Search Console, GA4, Bing, IndexNow and AI visibility
 - [SurferSEO](https://surferseo.com/) - Data-driven content optimization with real-time editor
 
 ### Text & Copywriting
@@ -109,10 +111,12 @@ The engine of organic growth and brand authority establishment. This stage repre
 - [Adobe Firefly](https://www.adobe.com/products/firefly.html) - AI-powered creative tools for image generation and editing
 - [Canva AI](https://www.canva.com/) - Design platform with Magic Write and image generators
 - [Google Veo](https://gemini.google.com/) - Advanced text-to-video with native audio generation (latest version)
+- [Hookcut](https://github.com/CancelYourSaas/hookcut-mcp) - MCP server that cuts long videos into branded, captioned vertical shorts
 - [InVideo AI](https://invideo.io/ai/) - Complete video creation from text prompts
 - [Lumen5](https://lumen5.com/) - Transform blog posts into engaging social videos
 - [Midjourney](https://www.midjourney.com/) - Advanced AI image generation with enhanced quality and control (latest version)
 - [Runway](https://runwayml.com/) - AI video generation and editing platform with advanced capabilities (latest version)
+- [Slidecut](https://github.com/CancelYourSaas/slidecut-mcp) - MCP server that makes TikTok and Instagram photo slideshows
 - [Synthesia](https://www.synthesia.io/) - Professional AI avatar videos in 140+ languages
 - [videos.social](https://videos.social/) - Turn blogs, PDFs, and prompts into editable faceless videos
 - [Vyond](https://www.vyond.com/) - AI animated video creation for business (Vyond Go)
@@ -160,6 +164,7 @@ The critical bridge between marketing awareness and revenue generation. This sta
 - [Salesloft Rhythm](https://salesloft.com/) - AI sales engagement engine, now part of combined Clari + Salesloft
 - [Smartlead](https://www.smartlead.ai/) - Cold email at scale with unlimited mailboxes, AI warmup, research agents
 - [Unify](https://www.unifygtm.com/) - AI-native warm outbound turning buying signals into email, phone, social
+- [X MCP](https://github.com/CancelYourSaas/x-mcp) - MCP server that finds X reply opportunities, drafts, schedules and posts
 
 ### Meeting & Scheduling
 
