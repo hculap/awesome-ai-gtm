@@ -160,6 +160,7 @@ The critical bridge between marketing awareness and revenue generation. This sta
 - [Salesloft Rhythm](https://salesloft.com/) - AI sales engagement engine, now part of combined Clari + Salesloft
 - [Smartlead](https://www.smartlead.ai/) - Cold email at scale with unlimited mailboxes, AI warmup, research agents
 - [Unify](https://www.unifygtm.com/) - AI-native warm outbound turning buying signals into email, phone, social
+- [Vendo AI](https://vendo-ai.com/) - AI SDR that turns live buying signals into email and LinkedIn outreach
 
 ### Meeting & Scheduling
 
