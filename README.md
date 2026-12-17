@@ -147,6 +147,7 @@ The critical bridge between marketing awareness and revenue generation. This sta
 - [AiSDR](https://aisdr.com/) - Full-cycle AI sales agent for omnichannel email, LinkedIn, and text outreach
 - [Amplemarket](https://www.amplemarket.com/) - AI sales engagement with the Duo copilot for signal-based outreach
 - [Artisan (Ava)](https://www.artisan.co/) - Autonomous AI BDR "Ava" for end-to-end email and social outbound
+- [BuyerNova](https://buyernova.com/tools) - Local-first B2B buyer research, DNS/SPF/DKIM/DMARC domain health checker, and conservative 30/day outbound CRM
 - [GMass AI](https://www.gmass.co/) - AI-powered email marketing and outreach automation
 - [Instantly.ai](https://instantly.ai/) - Cold email at scale with unlimited inboxes and AI management
 - [Lavender](https://www.lavender.ai/) - AI email assistant for writing and optimizing cold emails
