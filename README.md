@@ -139,6 +139,7 @@ The critical bridge between marketing awareness and revenue generation. This sta
 - [RocketReach](https://rocketreach.co/) - Contact intelligence: 700M+ profiles, verified emails/phones, AI lists
 - [Rox](https://rox.com/) - Agentic revenue platform with AI-agent swarms to prospect, qualify, manage deals
 - [Seamless](https://seamless.ai/) - Unified revenue platform (formerly Seamless.ai) with real-time B2B data
+- [traxy](https://traxy.ai/) - AI GTM engine for B2B teams that finds ICP-matched leads and drafts LinkedIn and email outreach
 - [ZoomInfo](https://www.zoominfo.com/) - AI-native GTM intelligence with 500M+ contacts and buyer-intent signals
 
 ### Email & Multi-Channel Outreach
