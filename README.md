@@ -196,6 +196,7 @@ The revenue optimization and customer lifecycle management stage. This final pha
 - [Instant Reply](https://www.instantreply.co/) - AI replies for Instagram, WhatsApp, and Messenger with human review and CRM handoff
 - [Lorikeet](https://www.lorikeetcx.ai/) - AI concierge resolving complex, multi-step tickets for regulated industries
 - [Maven AGI](https://www.mavenagi.com/) - Enterprise AI agents automating support across chat, email, and voice
+- [Momentum AI (AI Managed Agents)](https://agents.needmomentum.com/ai-managed-agents/) - Managed AI agents for phones, inbox, reporting, and site watch with human sign-off
 - [Parloa](https://www.parloa.com/) - Agentic AI automating contact-center conversations across voice and digital
 - [Salesforce Agentforce](https://www.salesforce.com/agentforce/) - CRM-native agentic AI service agents, pay-per-resolution
 - [Sierra](https://sierra.ai/) - Enterprise AI agents for autonomous customer service across chat, voice, email
