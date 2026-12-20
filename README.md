@@ -167,6 +167,7 @@ The critical bridge between marketing awareness and revenue generation. This sta
 - [Calendly](https://calendly.com/) - Market-leading scheduling automation platform
 - [Lindy](https://www.lindy.ai/) - AI assistant for meeting scheduling and workflow automation
 - [Reclaim.ai](https://reclaim.ai/) - AI calendar copilot for intelligent scheduling and time management
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents, including searchable context from focused windows and calls via local audio transcription, stored on your computer by default. Useful for sales and go-to-market workflows.
 - [SchedulerAI](https://www.scheduler.ai/) - All-in-one AI meeting assistant with conversational booking
 - [Sidekick AI](https://sidekick.ai/) - AI-powered scheduling and calendar optimization platform
 
