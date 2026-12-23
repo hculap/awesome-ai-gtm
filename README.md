@@ -111,6 +111,9 @@ The engine of organic growth and brand authority establishment. This stage repre
 - [Google Veo](https://gemini.google.com/) - Advanced text-to-video with native audio generation (latest version)
 - [InVideo AI](https://invideo.io/ai/) - Complete video creation from text prompts
 - [Lumen5](https://lumen5.com/) - Transform blog posts into engaging social videos
+- [MakeAIVideo](https://makeaivideo.ai) - Browser-based AI video generator for creating short-form marketing and social clips from prompts
+- [PostEverywhere](https://posteverywhere.ai) - Cross-platform social media scheduling and AI content distribution for GTM teams
+- [CRM for Agents](https://crmforagents.ai) - AI-assisted CRM for managing outbound leads, pipelines, and automated follow-ups
 - [Midjourney](https://www.midjourney.com/) - Advanced AI image generation with enhanced quality and control (latest version)
 - [Runway](https://runwayml.com/) - AI video generation and editing platform with advanced capabilities (latest version)
 - [Synthesia](https://www.synthesia.io/) - Professional AI avatar videos in 140+ languages
