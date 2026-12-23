@@ -277,6 +277,7 @@ The connective tissue that transforms individual AI agents into a unified, auton
 - [Pipedream](https://pipedream.com/) - Developer-first integration platform with code steps and AI workflow building
 - [Relay.app](https://www.relay.app/) - AI automation with human-in-the-loop approval steps built in
 - [Tray.ai](https://tray.ai/) - Enterprise integration platform with an agent builder on top
+- [WAR ROOM](https://getwarroom.vercel.app/) - AI VP runs nine AI departments (marketing, sales, research) with CEO approval gates
 - [Workato](https://www.workato.com/) - Enterprise automation and iPaaS with AI-driven agent workflows
 
 **Key Components**:
