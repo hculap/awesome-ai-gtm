@@ -66,6 +66,7 @@ The foundational stage where entrepreneurial vision meets market reality. This c
 - [Inteldo](https://inteldo.com/) - Business research across connected data and external sources using specialist agents
 - [MyMap.AI Market Analysis](https://www.mymap.ai/market-analysis-tool) - Generate comprehensive market analysis from single topic input
 - [Quantilope](https://www.quantilope.com/) - AI-native consumer research platform with quinn AI co-pilot
+- [RedCopilot](https://redcopilot.certifiedkarma.com/) - AI chat and hosted MCP server over recent Reddit data for audience research, trending posts per subreddit and keyword thread search
 - [Sembly AI (Semblian)](https://www.sembly.ai/) - AI-driven market research and competitive intelligence
 - [SparkToro](https://sparktoro.com/) - Audience research tool with AI-powered insights and recommendations
 - [Statista](https://www.statista.com/) - AI Copilot for market data and statistical insights
