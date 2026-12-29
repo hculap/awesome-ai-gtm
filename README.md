@@ -326,6 +326,7 @@ The foundational layer that powers all specialized AI agents in the GTM stack. T
 - [Google AI Platform](https://cloud.google.com/ai-platform) - Cloud-based AI development and deployment platform
 - [Hugging Face](https://huggingface.co/) - Platform for ML models, datasets, and AI applications
 - [Pinecone](https://www.pinecone.io/) - Vector database for AI applications and semantic search
+- [TranscriptFeed](https://transcriptfeed.com) - YouTube Transcript API and hosted Streamable HTTP MCP server (`io.github.transcriptfeed/transcriptfeed-mcp`) returning chapter-aware RAG chunks, metadata, comments, search, and RSS feeds
 - [Weaviate](https://weaviate.io/) - Vector database with AI-native search and classification
 
 *Note: Main LLM APIs (Anthropic Claude API, OpenAI API) are listed in the [Large Language Models](#large-language-models-llms) section above.*
