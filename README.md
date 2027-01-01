@@ -186,6 +186,23 @@ The revenue optimization and customer lifecycle management stage. This final pha
 - [Relevance AI](https://relevanceai.com/) - Custom AI agents for sales pipeline management
 - [Salesforce Sales Cloud](https://www.salesforce.com/products/sales-cloud/) - #1 AI CRM with Einstein capabilities
 
+<details>
+<summary>CRM demo exercise · The customer changes the order while a quote is open</summary>
+
+Give each supplier the same fictional print job. Split a leaflet order between two stores, with a different address on each version. Use a test outbox and disable live delivery and printing.
+
+| Try this | Ask the supplier to show |
+| --- | --- |
+| Move part of the order to the other store. Keep the total unchanged. | The old quote stays on hold and the rep sees which quantities changed. |
+| Make the latest CRM message unavailable. | The team can see why sending is blocked and who needs to check the order. |
+| Restore access to the latest message. Confirm the new split with the estimator, update the draft and have the rep approve it. | The revised quote reaches the test outbox. After the customer accepts it, check the job ticket at the press. |
+
+Record the result for each supplier before comparing prices. For a read-only trial, have staff do the edits and leave the assistant in charge of the draft.
+
+The maintainer’s [sample order and CSV answer key](https://gist.github.com/hculap/4d461597dccb9c0e3609b7e18f3ab4cb) cover both sales and production. If you’re evaluating Claude, the [rollout planner](https://szymonpaluch.com/claude-for-business) lets you compare the trial budget with the total including any remaining seat fees.
+
+</details>
+
 ### Customer Service & Support
 
 - [Ada](https://www.ada.cx/) - Enterprise AI customer service platform with a Reasoning Engine across channels
