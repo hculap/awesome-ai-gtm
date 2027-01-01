@@ -219,6 +219,7 @@ The maintainer’s [sample order and CSV answer key](https://gist.github.com/hcu
 - [SwiftCX](https://www.swiftcx.com/) - AI Agent and Copilot hybrid approach for customer experience
 - [Workforce Wave](https://www.workforcewave.com/) - AI voice agents for 24/7 call answering, booking, and lead capture
 - [Zendesk AI](https://www.zendesk.com/ai/) - AI-powered customer service and support automation
+- [Feedvote](https://feedvote.app) - Customer feedback boards, public roadmaps, and changelogs with 2-way GitHub, Linear, and Jira sync.
 
 ## 🚀 Growth & Optimization
 
