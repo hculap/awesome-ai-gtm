@@ -199,7 +199,9 @@ Give each supplier the same fictional print job. Split a leaflet order between t
 
 Record the result for each supplier before comparing prices. For a read-only trial, have staff do the edits and leave the assistant in charge of the draft.
 
-The maintainer’s [sample order and CSV answer key](https://gist.github.com/hculap/4d461597dccb9c0e3609b7e18f3ab4cb) cover both sales and production. If you’re evaluating Claude, the [rollout planner](https://szymonpaluch.com/claude-for-business) lets you compare the trial budget with the total including any remaining seat fees.
+The maintainer’s [sample order and CSV answer key](https://gist.github.com/hculap/4d461597dccb9c0e3609b7e18f3ab4cb) cover both sales and production.
+
+Before the next demo, ask who can release a held quote and who fixes a stale job ticket after launch. Adapt these [questions for the supplier](https://szymonpaluch.com/ai-vendor-checklist) to the answers already in your proposal. If you’re trying Claude, [compare Team seat prices](https://szymonpaluch.com/claude-for-business) and open the planner below the result for integration and support costs.
 
 </details>
 
