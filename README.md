@@ -211,6 +211,7 @@ Before the next demo, ask who can release a held quote and who fixes a stale job
 - [Chatbase](https://www.chatbase.co/) - AI support agents with real-time business data integration
 - [ChatBot.com](https://www.chatbot.com/) - AI chatbot with drag-and-drop Visual Builder
 - [Decagon](https://decagon.ai/) - AI concierge deploying autonomous support agents across chat, email, voice
+- [Enhanciar](https://enhanciar.in/) - Company brain: answers from Slack, Gmail and docs with sources, then drafts the reply for approval
 - [Fin.ai](https://fin.ai/) - AI customer service agent (formerly Intercom) resolving ~76% across chat, email, voice
 - [Instant Reply](https://www.instantreply.co/) - AI replies for Instagram, WhatsApp, and Messenger with human review and CRM handoff
 - [Lorikeet](https://www.lorikeetcx.ai/) - AI concierge resolving complex, multi-step tickets for regulated industries
